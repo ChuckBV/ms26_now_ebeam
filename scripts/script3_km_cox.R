@@ -58,8 +58,8 @@ lvl_key
 # 6          6  376   521
 
 lvl_labels <- c(
-  "Control (stay)",
-  "Control (travel)",
+  "LC",
+  "TC",
   sprintf("%d | %d Gy", lvl_key$run1[3:6], lvl_key$run2[3:6])
 )
 
