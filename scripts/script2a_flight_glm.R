@@ -23,7 +23,7 @@ df_flight
 # 2 1     Male      4     0    10
 # 3 1     Male      6     0    10
 
-    # Note that run is a factor
+    # Note that run is a factor # nolint
 
 # Examine GLM w binomial distribution
 m <- glm(cbind(y, n - y) ~ dose*sex + dose*Run + sex*Run,
